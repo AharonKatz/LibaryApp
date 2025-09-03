@@ -1,0 +1,35 @@
+{
+  "books": [
+    {
+      "title": "Harry Potter",
+      "totalCopies": 3,
+      "availableCopies": 2
+    },
+    {
+      "title": "Lord of the Rings",
+      "totalCopies": 2,
+      "availableCopies": 2
+    },
+    {
+      "title": "The Hobbit",
+      "totalCopies": 4,
+      "availableCopies": 4
+    },
+    {
+      "title": "Yonathan hakatan",
+      "totalCopies": 1,
+      "availableCopies": 1
+    }
+  ],
+  "user": {
+    "name": "Aharon Katz",
+    "loans": [
+      {
+        "title": "Harry Potter",
+        "quantity": 1,
+        "loanDate": "2025-09-03"
+      }
+    ],
+    "fine": 0
+  }
+}
